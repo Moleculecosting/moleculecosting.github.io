@@ -34,7 +34,7 @@ export function About() {
           <ul className="space-y-8">
             {PILLARS.map(({ icon: Icon, title, body }) => (
               <li key={title} className="flex gap-5">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[3px] border border-line bg-white text-espresso">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-white text-espresso">
                   <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
                 </span>
                 <div className="border-b border-line pb-8">

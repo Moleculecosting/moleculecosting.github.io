@@ -36,16 +36,16 @@ function ProductPreview() {
             <p className="text-[10px] font-medium text-stone">Step 1 · BFD</p>
           </div>
 
-          <div className="mt-3 rounded-[3px] border border-line bg-alabaster/60 p-3 sm:p-4">
+          <div className="mt-3 rounded-lg border border-line bg-alabaster/60 p-3 sm:p-4">
             <div className="flex w-[calc((100%-3rem)/5)] flex-col items-center text-[10px] font-medium text-stone sm:w-[calc((100%-5rem)/5)] sm:text-[11px]" aria-hidden="true">
-              <span className="rounded-[2px] border border-dashed border-terracotta/70 px-1.5 py-0.5 text-terracotta">RM in</span>
+              <span className="rounded-md border border-dashed border-terracotta/70 px-1.5 py-0.5 text-terracotta">RM in</span>
               <span className="h-3 w-px bg-terracotta/60" />
             </div>
 
             <ol className="mt-1 flex items-stretch">
               {BFD_BLOCKS.map((b, i) => (
                 <Fragment key={b}>
-                  <li className="flex min-w-0 flex-1 items-center justify-center rounded-[3px] border border-espresso bg-white px-1 py-2.5 text-center text-[9px] leading-tight font-semibold text-ink sm:text-[11px]">
+                  <li className="flex min-w-0 flex-1 items-center justify-center rounded-lg border border-espresso bg-white px-1 py-2.5 text-center text-[9px] leading-tight font-semibold text-ink sm:text-[11px]">
                     {b}
                   </li>
                   {i < BFD_BLOCKS.length - 1 ? (
@@ -69,7 +69,7 @@ function ProductPreview() {
                 <span className="h-px w-4 bg-espresso" aria-hidden="true" />
                 Process stream
               </span>
-              <span className="rounded-[2px] bg-taupe px-1.5 py-0.5 font-semibold text-espresso">MB &amp; EB</span>
+              <span className="rounded-md bg-taupe px-1.5 py-0.5 font-semibold text-espresso">MB &amp; EB</span>
             </div>
           </div>
         </section>
@@ -95,11 +95,11 @@ function ProductPreview() {
             </ul>
           </div>
           <div className="flex flex-row gap-3 sm:w-32 sm:flex-col">
-            <div className="flex-1 rounded-[3px] border border-line bg-alabaster p-3">
+            <div className="flex-1 rounded-lg border border-line bg-alabaster p-3">
               <p className="text-[10px] font-semibold tracking-wide text-stone uppercase">OPEX</p>
               <p className="mt-1 font-serif text-base font-semibold text-ink">Rolled up</p>
             </div>
-            <div className="flex-1 rounded-[3px] border border-espresso bg-espresso p-3 text-alabaster">
+            <div className="flex-1 rounded-lg border border-espresso bg-espresso p-3 text-alabaster">
               <p className="text-[10px] font-semibold tracking-wide text-alabaster/75 uppercase">Output</p>
               <p className="mt-1 font-serif text-base font-semibold">First cost number</p>
             </div>

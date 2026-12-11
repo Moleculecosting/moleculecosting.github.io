@@ -89,7 +89,7 @@ export function AccessModal({ open, onClose }: AccessModalProps) {
             <button
               type="button"
               onClick={onClose}
-              className="-mt-1 -mr-2 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[3px] text-stone transition-colors hover:bg-taupe hover:text-espresso"
+              className="-mt-1 -mr-2 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-stone transition-colors hover:bg-taupe hover:text-espresso"
               aria-label="Close dialog"
             >
               <X className="h-5 w-5" aria-hidden="true" />

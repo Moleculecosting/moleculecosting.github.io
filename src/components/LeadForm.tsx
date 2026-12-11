@@ -35,7 +35,7 @@ function Field({ id, name, label, errors, optional, className = '', children }: 
       </label>
       {children({ id, 'aria-invalid': Boolean(error), 'aria-describedby': error ? errorId : undefined })}
       {error ? (
-        <p id={errorId} className="mt-1.5 text-xs font-medium text-[#8A3B1F]">
+        <p id={errorId} className="mt-1.5 text-xs font-medium text-[#BE123C]">
           {error}
         </p>
       ) : null}
@@ -46,7 +46,7 @@ function Field({ id, name, label, errors, optional, className = '', children }: 
 export function LeadForm({ idPrefix, source, submitLabel = 'Submit Request', onDone, doneLabel = 'Close' }: LeadFormProps) {
   const { values, errors, status, onChange, onSubmit, reset } = useLeadForm(source)
   const fid = (n: string) => `${idPrefix}-${n}`
-  const invalidClass = (n: keyof LeadFormValues) => (errors[n] ? ' border-[#8A3B1F]' : '')
+  const invalidClass = (n: keyof LeadFormValues) => (errors[n] ? ' border-[#BE123C]' : '')
 
   if (status === 'success') {
     return (
@@ -172,8 +172,8 @@ export function LeadForm({ idPrefix, source, submitLabel = 'Submit Request', onD
       </div>
 
       {status === 'error' ? (
-        <div role="alert" className="flex items-start gap-2.5 rounded-[3px] border border-[#8A3B1F]/40 bg-white px-4 py-3 text-sm text-ink sm:col-span-2">
-          <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#8A3B1F]" aria-hidden="true" />
+        <div role="alert" className="flex items-start gap-2.5 rounded-lg border border-[#BE123C]/40 bg-white px-4 py-3 text-sm text-ink sm:col-span-2">
+          <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-[#BE123C]" aria-hidden="true" />
           <span>
             Something went wrong sending your request. Please try again, or email us at{' '}
             <a href={`mailto:${CONTACT_EMAIL}`} className="font-medium text-espresso underline underline-offset-2">

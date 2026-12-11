@@ -1,18 +1,21 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-alabaster: #faf9f7;
-  --color-taupe: #efe8e2;
-  --color-espresso: #4e3e35;
-  --color-charcoal-brown: #362a24;
-  --color-terracotta: #a87f66;
-  --color-slate-industrial: #5d6a75;
-  --color-ink: #141414;
-  --color-body: #3a3a3a;
-  --color-stone: #7a6c63;
-  --color-line: #ddd4cc;
+  /* Palette matched to the costing app (Tailwind slate / blue scale).
+     Token names kept from the original design so components need no changes. */
+  --color-alabaster: #f8fafc; /* page background      (slate-50)  */
+  --color-taupe: #eff6ff; /* highlight surfaces    (blue-50)   */
+  --color-espresso: #1e40af; /* primary accent/buttons (blue-800) */
+  --color-charcoal-brown: #1e3a8a; /* hover / dark accent  (blue-900)  */
+  --color-terracotta: #3b82f6; /* chart accent         (blue-500)  */
+  --color-slate-industrial: #64748b; /* chart secondary   (slate-500) */
+  --color-ink: #0f172a; /* headings             (slate-900) */
+  --color-body: #334155; /* body text            (slate-700) */
+  --color-stone: #64748b; /* muted labels         (slate-500) */
+  --color-line: #e2e8f0; /* borders              (slate-200) */
 
-  --font-serif: 'Source Serif 4', 'Merriweather', Georgia, 'Times New Roman', serif;
+  /* Headings use Inter, like the app (token name kept for compatibility). */
+  --font-serif: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
@@ -43,7 +46,7 @@
   h2,
   h3,
   h4 {
-    @apply font-serif text-ink;
+    @apply font-serif font-bold tracking-tight text-ink;
   }
 
   :focus-visible {
@@ -61,7 +64,7 @@
 }
 
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-[3px] px-5 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-60;
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-60;
 }
 
 @utility btn-primary {
@@ -77,5 +80,5 @@
 }
 
 @utility field-input {
-  @apply w-full rounded-[3px] border border-line bg-white px-3.5 py-2.5 text-base text-ink transition-colors placeholder:text-stone/70 focus:border-espresso sm:text-sm;
+  @apply w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-base text-ink transition-colors placeholder:text-stone/70 focus:border-espresso sm:text-sm;
 }

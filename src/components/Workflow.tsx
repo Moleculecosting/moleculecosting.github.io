@@ -65,7 +65,7 @@ function Connector({ label, vertical }: { label?: Step['outLabel']; vertical: bo
           <ArrowDown className="mt-auto -mb-1.5 h-3.5 w-3.5 shrink-0 text-espresso" aria-hidden="true" />
         </div>
         {label ? (
-          <span className="rounded-[2px] border border-line bg-white px-2 py-1 text-[11px] font-semibold text-espresso">
+          <span className="rounded-md border border-line bg-white px-2 py-1 text-[11px] font-semibold text-espresso">
             {label.short}
             <span className="font-normal text-stone"> — {label.long}</span>
           </span>
@@ -77,7 +77,7 @@ function Connector({ label, vertical }: { label?: Step['outLabel']; vertical: bo
     <div className="relative flex h-16 min-w-0 flex-1 items-center px-1" aria-hidden={label ? undefined : true}>
       {label ? (
         <span
-          className="absolute bottom-[calc(50%+8px)] left-1/2 w-max max-w-full -translate-x-1/2 rounded-[2px] border border-line bg-white px-1.5 py-0.5 text-center text-[10px] leading-tight font-semibold text-balance text-espresso"
+          className="absolute bottom-[calc(50%+8px)] left-1/2 w-max max-w-full -translate-x-1/2 rounded-md border border-line bg-white px-1.5 py-0.5 text-center text-[10px] leading-tight font-semibold text-balance text-espresso"
           title={label.long}
         >
           {label.short}
@@ -109,7 +109,7 @@ export function Workflow() {
       >
         <span
           className={`relative flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-espresso transition-all duration-200 lg:h-16 lg:w-16 ${
-            selected ? 'bg-espresso text-alabaster shadow-[0_0_0_6px_rgba(78,62,53,0.12)]' : 'bg-taupe text-espresso group-hover:bg-[#E5DBD2]'
+            selected ? 'bg-espresso text-alabaster shadow-[0_0_0_6px_rgba(78,62,53,0.12)]' : 'bg-taupe text-espresso group-hover:bg-[#DBEAFE]'
           }`}
         >
           <Icon className="h-6 w-6" strokeWidth={1.6} aria-hidden="true" />

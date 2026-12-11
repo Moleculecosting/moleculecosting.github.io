@@ -58,7 +58,7 @@ function RiskGraphic() {
       </div>
 
       <div
-        className="mt-3 grid gap-px overflow-hidden rounded-[2px] border border-line bg-line"
+        className="mt-3 grid gap-px overflow-hidden rounded-md border border-line bg-line"
         style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}
         aria-hidden="true"
       >
@@ -125,7 +125,7 @@ export function Problem() {
           <ol className="divide-y divide-line overflow-hidden rounded-md border border-line bg-white">
             {PAIN_POINTS.map(({ icon: Icon, title, body }, i) => (
               <li key={title} className="flex gap-4 p-5 transition-colors hover:bg-taupe/40 sm:gap-5 sm:p-6">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[3px] border border-line bg-alabaster text-espresso">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-alabaster text-espresso">
                   <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
                 </span>
                 <div>

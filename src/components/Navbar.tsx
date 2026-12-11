@@ -65,7 +65,7 @@ export function Navbar({ onRequestAccess }: { onRequestAccess: () => void }) {
         <button
           ref={toggleRef}
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-[3px] border border-line text-espresso transition-colors hover:bg-taupe lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line text-espresso transition-colors hover:bg-taupe lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? 'Close menu' : 'Open menu'}
